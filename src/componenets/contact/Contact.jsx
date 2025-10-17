@@ -16,10 +16,10 @@ const Contact = () => {
 							<i className='bx bx-mail-send contact-card-icon'></i>
 
 							<h3 className='contact-card-title'>Email</h3>
-							<span className='contact-card-data'>alamutukhalid@gmail.com</span>
+							<span className='contact-card-data'>reach.out.to.hussein@gmail.com</span>
 
 							<a
-								href='mailto:alamutukhalid@gmail.com'
+								href='mailto:react.out.to.hussein@gmail.com'
 								target='_blank'
 								rel='noreferrer'
 								className='contact-button'
@@ -32,10 +32,10 @@ const Contact = () => {
 							<i className='bx bxl-whatsapp contact-card-icon'></i>
 
 							<h3 className='contact-card-title'>Whatapp</h3>
-							<span className='contact-card-data'>+2348089721775</span>
+							<span className='contact-card-data'>+2349032469798</span>
 
 							<a
-								href='https://api.whatsapp.com/send?phone=+2348089721775&text=Hello'
+								href='https://api.whatsapp.com/send?phone=+2349032469798&text=Hello'
 								target='_blank'
 								rel='noreferrer'
 								className='contact-button'
@@ -45,13 +45,13 @@ const Contact = () => {
 						</div>
 
 						<div className='contact-card'>
-							<i className='bx bxl-messenger contact-card-icon'></i>
+							<i className='bx bxl-twitter contact-card-icon'></i>
 
-							<h3 className='contact-card-title'>Messenger</h3>
-							<span className='contact-card-data'>khalidhaykay.alamutu</span>
+							<h3 className='contact-card-title'>X</h3>
+							<span className='contact-card-data'>@elonboyyyy</span>
 
 							<a
-								href='https://m.me/khalidhaykay.alamutu'
+								href='https://x.com/elonboyyyy'
 								target='_blank'
 								rel='noreferrer'
 								className='contact-button'

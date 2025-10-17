@@ -7,7 +7,7 @@ export const Data = [
 		link: 'https://www.linkedin.com/in/okiki-omisande-b672a7229',
 		title: 'Blockchain Security Researcher',
 		description:
-			"Khalid is the kind of developer who makes hard things feel straightforward. We've worked together on projects where things got messy fast — and every time, he brought structure, patience, and a sharp eye for what actually matters. He doesn’t just write code, he thinks in systems, and that’s rare. Any team would be lucky to have him",
+			"Hussein is the kind of developer who makes hard things feel straightforward. We've worked together on projects where things got messy fast — and every time, he brought structure, patience, and a sharp eye for what actually matters. He doesn’t just write code, he thinks in systems, and that’s rare. Any team would be lucky to have him",
 	},
 	{
 		id: 1,
@@ -16,7 +16,7 @@ export const Data = [
 		link: 'https://www.linkedin.com/in/felix-dawodu-ba2b08211',
 		title: 'Software Developer',
 		description:
-			'Working with Khalid has been a consistently smooth experience. He’s methodical, proactive, and always willing to dig deep into tricky problems. On our recent project, I particularly admired how quickly he could turn feedback into elegant solutions. You definitely want him on your team.',
+			"Working with Hussein has been a consistently smooth experience. He’s methodical, proactive, and always willing to dig deep into tricky problems. On our recent project, I particularly admired how quickly he could turn feedback into elegant solutions. You definitely want him on your team.",
 	},
 	{
 		id: 2,
@@ -25,15 +25,15 @@ export const Data = [
 		link: null,
 		title: 'UIUX designer',
 		description:
-			'Khalid is a developer with a rare eye for user-centric design. His knack for rapid iteration and attention to detail ensured a seamless bridge between UX and implementation. He’s the kind of technical partner who elevates both product and process.',
+			'Hussein is a developer with a rare eye for user-centric design. His knack for rapid iteration and attention to detail ensured a seamless bridge between UX and implementation. He’s the kind of technical partner who elevates both product and process.',
 	},
 	{
 		id: 3,
-		image: null,
-		name: 'Yusuf A Hussein',
-		link: null,
-		title: 'Frontend Engineer',
+					image:'https://cdn.jsdelivr.net/gh/KhalidHayKay/Assets@e5ea5f78ba4bcf002e161181ab53eaba331f7ec7/Portfolio/about_img.jpg',
+		name: 'Alamutu Khalid',
+		link: 	'https://www.linkedin.com/in/alamutu-khalid',
+		title: 'Fullstack Engineer',
 		description:
-			'We’ve collaborated on multiple projects. Khalid has a sharp eye for detail and moves fast. He brings energy, curiosity, and a real drive to ship functional code. He’s the type of engineer you want in your team.',
+			'We’ve collaborated on multiple projects. Hussein has a sharp eye for detail and moves fast. He brings energy, curiosity, and a real drive to ship functional code. He’s the type of engineer you want in your team.',
 	},
 ];

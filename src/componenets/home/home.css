@@ -59,7 +59,7 @@
 }
 
 .home-img {
-	background: url(https://cdn.jsdelivr.net/gh/KhalidHayKay/Assets@e5ea5f78ba4bcf002e161181ab53eaba331f7ec7/Portfolio/home_img.JPG);
+	background: url("/mines.JPG");
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;

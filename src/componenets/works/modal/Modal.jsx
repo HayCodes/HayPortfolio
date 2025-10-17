@@ -16,15 +16,6 @@ const Modal = ({ item, workIndex }) => {
 				></p>
 
 				<div className='modal-links'>
-					<a
-						href={item.github}
-						target='_blank'
-						rel='noreferrer'
-						className='modal-link'
-					>
-						<span className='modal-link-title'>Github</span>
-						<i className='bx bxl-github modal-link-icon'></i>
-					</a>
 					{item.website && (
 						<a
 							href={item.website}

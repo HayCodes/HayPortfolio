@@ -20,11 +20,11 @@ export const Data = [
 		description:
 			'Building clean, secure APIs and integrating third-party services.',
 		services: [
-			'RESTful APIs using PHP, Laravel & MySQL',
-			'Third-party API integration (e.g., Stripe, Mailchimp, etc.)',
+			'RESTful APIs.',
+			'Third-party API integration (e.g., Stripe, Agora, OneSignal, etc.)',
 			'Secure data handling & validation',
 			'Clear error handling and helpful API docs',
-			'Clear docs included (I also write dev articles).',
+			'Clear documentations included.',
 		],
 	},
 	{
@@ -34,9 +34,8 @@ export const Data = [
 		description:
 			'From first push to long-term stability — I help you ship and keep it running smoothly.',
 		services: [
-			'Laravel & React/Next.js project setup',
-			'Dockerized backend environments',
-			'Deployments using Netlify, Vercel, or Render',
+			'React/Next.js project setup',
+			'Deployments using Netlify or Vercel',
 			'Git version control & CI-ready setup',
 			'Bug fixes, performance tuning, and version upgrades',
 			'Ongoing async support and light DevOps guidance',

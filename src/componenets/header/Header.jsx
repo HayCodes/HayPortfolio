@@ -23,7 +23,7 @@ const Header = () => {
 			<header className={scrollDepth >= 80 ? 'scroll-header header' : 'header'}>
 				<nav className='nav container'>
 					<a href='index.html' className='nav-logo'>
-						Khalid
+						HUSSEIN YUSUF
 					</a>
 
 					<div className={toggle ? 'nav-menu show-menu' : 'nav-menu'}>
@@ -70,13 +70,13 @@ const Header = () => {
 							</li>
 							<li className='nav-item'>
 								<a
-									href='#portfolio'
-									onClick={() => setActiveNav('portfolio')}
+									href='#projects'
+									onClick={() => setActiveNav('projects')}
 									className={
-										activeNav === 'portfoilio' ? 'active-link nav-link' : 'nav-link'
+										activeNav === 'projects' ? 'active-link nav-link' : 'nav-link'
 									}
 								>
-									<i className='uil uil-briefcase-alt nav-icon'></i> Portfolio
+									<i className='uil uil-briefcase-alt nav-icon'></i> Projects
 								</a>
 							</li>
 							<li className='nav-item'>

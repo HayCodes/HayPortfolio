@@ -1,6 +1,8 @@
 import './about.css';
 import FilesSVG from '../../assets/files.svg?react';
 import Info from './Info';
+import MyCV from "/Hussein- Frontend Engineer.pdf"
+import MyAvatar from "/my avatar.png"
 
 const About = () => {
 	return (
@@ -10,7 +12,7 @@ const About = () => {
 
 			<div className='about-container container grid'>
 				<img
-					src='https://cdn.jsdelivr.net/gh/KhalidHayKay/Assets@e5ea5f78ba4bcf002e161181ab53eaba331f7ec7/Portfolio/about_img.jpg'
+					src={MyAvatar}
 					alt='about__img'
 					className='about-img'
 				/>
@@ -19,17 +21,12 @@ const About = () => {
 					<Info />
 
 					<p className='about-description'>
-						I'm a {2025 - 2003}-year-old fullstack developer helping founders and
-						small teams build and launch web products fast.<br></br> I use tools like
-						React, Next.js, Laravel, Tailwind, and MySQL to create responsive UIs and
-						clean backend logic. From MVPs to APIs to bug fixes, I move quickly and
-						communicate clearly.
+						Hi! I'm a frontend developer dedicated to helping founders and small teams bring their ideas to life. Using React, Next.js, and TailwindCSS, I create responsive UIs and tackle everything from MVPs to bug fixes. I value clear communication and collaboration, ensuring we’re aligned as we build your vision. Let’s connect and create something amazing!
 					</p>
 
 					<a
 						download
-						href='https://cdn.jsdelivr.net/gh/KhalidHayKay/Assets@e28212aaef3b22a5c20e74232538152f4fcef793/Portfolio/Alamutu_Khalid_FullStack_CV.pdf'
-						target='_blank'
+href={MyCV}						target='_blank'
 						rel='noreferrer'
 						className='button button-flex'
 					>

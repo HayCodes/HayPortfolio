@@ -4,8 +4,8 @@ import './works.css';
 
 const Works = () => {
 	return (
-		<section className='work section' id='portfolio'>
-			<h2 className='section-title'>Portfolio</h2>
+		<section className='work section' id='projects'>
+			<h2 className='section-title'>Projects</h2>
 			<span className='section-subtitle'>My most recent works</span>
 
 			<div className='works-container container grid'>

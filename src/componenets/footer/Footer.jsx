@@ -4,7 +4,7 @@ const Footer = () => {
 	return (
 		<footer className='footer'>
 			<div className='footer-container container'>
-				<h1 className='footer-title'>Khalid</h1>
+				<h1 className='footer-title'>HUSSEIN YUSUF</h1>
 
 				<ul className='footer-list'>
 					<li>
@@ -13,7 +13,7 @@ const Footer = () => {
 						</a>
 					</li>
 					<li>
-						<a href='#project' className='footer-link'>
+						<a href='#projects' className='footer-link'>
 							Projects
 						</a>
 					</li>
@@ -26,15 +26,15 @@ const Footer = () => {
 
 				<div className='footer-social'>
 					<a
-						href='https://alamutukhalid.hashnode.dev'
+						href='https://github.com/haycodes'
 						target='_blank'
 						rel='noreferrer'
 						className='footer-social-link'
 					>
-						<i class='bx bx-pencil'></i>
+						<i class='bx bxl-github'></i>
 					</a>
 					<a
-						href='https://x.com/KhalidHayKay'
+						href='https://x.com/elonboyyyy'
 						target='_blank'
 						rel='noreferrer'
 						className='footer-social-link'
@@ -42,7 +42,7 @@ const Footer = () => {
 						<i className='bx bxl-twitter'></i>
 					</a>
 					<a
-						href='https://www.linkedin.com/in/alamutu-khalid'
+						href='https://www.linkedin.com/in/this-is-hussein'
 						target='_blank'
 						rel='noreferrer'
 						className='footer-social-link'
@@ -51,7 +51,7 @@ const Footer = () => {
 					</a>
 				</div>
 
-				<span className='footer-copy'>&#169; Alamutu Khalid.</span>
+				<span className='footer-copy'>&#169; Hussein Yusuf.</span>
 			</div>
 		</footer>
 	);

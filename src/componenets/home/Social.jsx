@@ -2,7 +2,7 @@ const Social = () => {
 	return (
 		<div className='home-social'>
 			<a
-				href='https://x.com/KhalidHayKay'
+				href='https://x.com/elonboyyyy'
 				target='_blank'
 				rel='noreferrer'
 				className='home-social-icon'
@@ -10,7 +10,7 @@ const Social = () => {
 				<i className='uil uil-twitter-alt'></i>
 			</a>
 			<a
-				href='https://github.com/KhalidHayKay'
+				href='https://github.com/HayCodes'
 				target='_blank'
 				rel='noreferrer'
 				className='home-social-icon'
@@ -18,7 +18,7 @@ const Social = () => {
 				<i className='uil uil-github-alt'></i>
 			</a>
 			<a
-				href='https://www.linkedin.com/in/alamutu-khalid'
+				href='https://www.linkedin.com/in/this-is-hussein'
 				target='_blank'
 				rel='noreferrer'
 				className='home-social-icon'
