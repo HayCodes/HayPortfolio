@@ -1,48 +1,66 @@
-import { useEffect } from 'react';
-import './App.css';
-import About from './componenets/about/About';
-import Contact from './componenets/contact/Contact';
-import Footer from './componenets/footer/Footer';
-import Header from './componenets/header/Header';
-import Home from './componenets/home/Home';
-import ScrollUp from './componenets/scrollup/ScrollUp';
-import Services from './componenets/services/Services';
-import Skills from './componenets/skills/Skills';
-import Testimonials from './componenets/testimonials/Testimonials';
-import Works from './componenets/works/Works';
-import emailjs from '@emailjs/browser';
+import { useCallback, useEffect, useState } from 'react';
+import About from './components/About';
+import CommandMenu from './components/CommandMenu';
+import Contact from './components/Contact';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import ProjectDialog from './components/ProjectDialog';
+import Words from './components/Words';
+import Work from './components/Work';
+import { projects } from './data/profile';
+import { scrollToId, useTheme } from './lib/hooks';
 
 function App() {
+	const [theme, toggleTheme] = useTheme();
+	const [screen, setScreen] = useState(null);
+	const [projectId, setProjectId] = useState(null);
+	const [menuOpen, setMenuOpen] = useState(false);
+
 	useEffect(() => {
-		emailjs.init({
-			publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
-			blockHeadless: true,
-			blockList: {
-				// list: ['foo@emailjs.com', 'bar@emailjs.com'],
-			},
-			limitRate: {
-				id: 'app',
-				throttle: 10000,
-			},
-		});
+		const handleKey = (event) => {
+			if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+				event.preventDefault();
+				setMenuOpen((open) => !open);
+			}
+		};
+		window.addEventListener('keydown', handleKey);
+		return () => window.removeEventListener('keydown', handleKey);
 	}, []);
+
+	const openScreen = useCallback((id) => {
+		setScreen(id);
+		if (id) scrollToId('phone');
+	}, []);
+
+	const runApp = useCallback(
+		(id) => {
+			setProjectId(null);
+			openScreen(id);
+		},
+		[openScreen]
+	);
 
 	return (
 		<>
-			<Header />
-
-			<main className='main'>
-				<Home />
+			<a className='skip-link' href='#main'>
+				Skip to content
+			</a>
+			<Header theme={theme} onToggleTheme={toggleTheme} onOpenMenu={() => setMenuOpen(true)} />
+			<main id='main'>
+				<Hero screen={screen} setScreen={openScreen} theme={theme} onToggleTheme={toggleTheme} />
+				<Work onOpen={setProjectId} />
 				<About />
-				<Skills />
-				<Services />
-				<Works />
-				<Testimonials />
+				<Words />
 				<Contact />
 			</main>
-
-			<Footer />
-			<ScrollUp />
+			<ProjectDialog project={projects.find((p) => p.id === projectId)} onClose={() => setProjectId(null)} onRun={runApp} />
+			<CommandMenu
+				open={menuOpen}
+				onClose={() => setMenuOpen(false)}
+				onOpenProject={setProjectId}
+				onRun={runApp}
+				onToggleTheme={toggleTheme}
+			/>
 		</>
 	);
 }

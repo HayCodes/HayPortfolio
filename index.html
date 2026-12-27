@@ -3,21 +3,26 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="theme-color" content="#000000" />
-		<meta name="description" content="Hussein Yusuf Portfolio" />
+		<title>Hussein Yusuf, mobile and frontend engineer in Lagos</title>
+		<meta name="description" content="Hussein Yusuf builds mobile apps with Flutter and web apps with Next.js. Try the apps in your browser." />
+		<meta name="theme-color" content="#ffc21a" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Hussein Yusuf, mobile and frontend engineer" />
+		<meta property="og:description" content="I build mobile apps with Flutter. Try them in your browser." />
+		<meta property="og:url" content="https://husseinyusuf.vercel.app/" />
+		<meta property="og:image" content="https://husseinyusuf.vercel.app/og.png" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/png" href="/favicon.png" />
-		<!-- BOXICONS -->
-		<link
-			href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-			rel="stylesheet"
-		/>
-		<!-- UNICON -->
-		<link
-			rel="stylesheet"
-			href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
-		/>
-
-		<title>Hussein Yusuf - PORTFOLIO</title>
+		<script>
+			(function () {
+				var saved;
+				try {
+					saved = localStorage.getItem('theme');
+				} catch (e) {}
+				var dark = matchMedia('(prefers-color-scheme: dark)').matches;
+				document.documentElement.dataset.theme = saved || (dark ? 'dark' : 'light');
+			})();
+		</script>
 	</head>
 	<body>
 		<div id="root"></div>
