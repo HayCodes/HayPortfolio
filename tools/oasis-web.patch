@@ -1,0 +1,49 @@
+--- a/lib/components/loader.dart
++++ b/lib/components/loader.dart
+@@ -1,4 +1,6 @@
+ import 'dart:io';
++
++import 'package:flutter/foundation.dart' show kIsWeb;
+ import 'package:flutter/cupertino.dart';
+ import 'package:flutter/material.dart';
+ import 'package:flutter_hooks/flutter_hooks.dart';
+@@ -109,7 +111,7 @@
+   @override
+   Widget build(BuildContext context) {
+     return Center(
+-      child: !Platform.isIOS
++      child: kIsWeb || !Platform.isIOS
+           ? SizedBox(
+               height: size,
+               width: size,
+--- a/lib/core/integrations/http/api.client.dart
++++ b/lib/core/integrations/http/api.client.dart
+@@ -41,6 +41,9 @@
+             'device_id': options.headers['device_id'],
+           }, 'on-request');
+ 
++          // Web demo: the API is a folder of static JSON files.
++          options.path = '${options.path.split('?').first}.json';
++
+           return handler.next(options);
+         },
+         onResponse: (response, handler) {
+--- a/lib/environment.dart
++++ b/lib/environment.dart
+@@ -1,5 +1,7 @@
+ import 'dart:io' as io;
+ 
++import 'package:flutter/foundation.dart' show kIsWeb;
++
+ typedef AppConfig = ({
+   Environment env,
+   String baseUrl,
+@@ -48,7 +50,7 @@
+   );
+ 
+   static Environment _derive() {
+-    if (io.Platform.environment.containsKey('FLUTTER_TEST')) {
++    if (!kIsWeb && io.Platform.environment.containsKey('FLUTTER_TEST')) {
+       return testing;
+     }
+ 

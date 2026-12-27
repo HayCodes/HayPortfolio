@@ -1,0 +1,147 @@
+{
+ "product": {
+  "id": 1,
+  "name": "Grey Lounge Sofa",
+  "slug": "1",
+  "price": {
+   "amount": 640,
+   "currency": "USD",
+   "discount": 15
+  },
+  "popularity": 83,
+  "colors": [
+   "#1A1A1A",
+   "#C4A0A0"
+  ],
+  "featuredImage": {
+   "src": "/apps/oasis/assets/images/sofa.png",
+   "alt": "Grey Lounge Sofa"
+  },
+  "category": {
+   "name": "Living Room",
+   "slug": "living-room"
+  },
+  "tags": [
+   "demo"
+  ],
+  "createdAt": "2026-01-10T09:00:00Z",
+  "description": "A low three-seater with a slim metal base and loose cushions.",
+  "rating": 4.5,
+  "images": [
+   {
+    "src": "/apps/oasis/assets/images/sofa.png",
+    "alt": "Grey Lounge Sofa"
+   }
+  ]
+ },
+ "relatedProducts": [
+  {
+   "id": 2,
+   "name": "Oak Nightstand",
+   "slug": "2",
+   "price": {
+    "amount": 180,
+    "currency": "USD",
+    "discount": null
+   },
+   "popularity": 76,
+   "colors": [
+    "#1A1A1A",
+    "#C4A0A0"
+   ],
+   "featuredImage": {
+    "src": "/apps/oasis/assets/images/stand.png",
+    "alt": "Oak Nightstand"
+   },
+   "category": {
+    "name": "Bedroom",
+    "slug": "bedroom"
+   },
+   "tags": [
+    "demo"
+   ],
+   "createdAt": "2026-02-10T09:00:00Z"
+  },
+  {
+   "id": 3,
+   "name": "Wire Pendant Light",
+   "slug": "3",
+   "price": {
+    "amount": 95,
+    "currency": "USD",
+    "discount": null
+   },
+   "popularity": 69,
+   "colors": [
+    "#1A1A1A",
+    "#C4A0A0"
+   ],
+   "featuredImage": {
+    "src": "/apps/oasis/assets/images/light.png",
+    "alt": "Wire Pendant Light"
+   },
+   "category": {
+    "name": "Lighting",
+    "slug": "lighting"
+   },
+   "tags": [
+    "demo"
+   ],
+   "createdAt": "2026-03-10T09:00:00Z"
+  },
+  {
+   "id": 4,
+   "name": "Red Stove Kettle",
+   "slug": "4",
+   "price": {
+    "amount": 48,
+    "currency": "USD",
+    "discount": 20
+   },
+   "popularity": 62,
+   "colors": [
+    "#1A1A1A",
+    "#C4A0A0"
+   ],
+   "featuredImage": {
+    "src": "/apps/oasis/assets/images/kettle.png",
+    "alt": "Red Stove Kettle"
+   },
+   "category": {
+    "name": "Kitchen",
+    "slug": "kitchen"
+   },
+   "tags": [
+    "demo"
+   ],
+   "createdAt": "2026-04-10T09:00:00Z"
+  },
+  {
+   "id": 5,
+   "name": "Potted Monstera",
+   "slug": "5",
+   "price": {
+    "amount": 60,
+    "currency": "USD",
+    "discount": null
+   },
+   "popularity": 55,
+   "colors": [
+    "#1A1A1A",
+    "#C4A0A0"
+   ],
+   "featuredImage": {
+    "src": "/apps/oasis/assets/images/flower-vase.png",
+    "alt": "Potted Monstera"
+   },
+   "category": {
+    "name": "Decor",
+    "slug": "decor"
+   },
+   "tags": [
+    "demo"
+   ],
+   "createdAt": "2026-05-10T09:00:00Z"
+  }
+ ]
+}

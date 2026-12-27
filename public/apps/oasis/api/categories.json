@@ -1,0 +1,49 @@
+{
+ "data": [
+  {
+   "id": 1,
+   "name": "Living Room",
+   "slug": "living-room",
+   "description": "Pieces for the living room.",
+   "image": "/apps/oasis/assets/images/sofa.png",
+   "popularity": 50,
+   "productCount": 1
+  },
+  {
+   "id": 2,
+   "name": "Bedroom",
+   "slug": "bedroom",
+   "description": "Pieces for the bedroom.",
+   "image": "/apps/oasis/assets/images/stand.png",
+   "popularity": 50,
+   "productCount": 1
+  },
+  {
+   "id": 3,
+   "name": "Lighting",
+   "slug": "lighting",
+   "description": "Lighting pieces.",
+   "image": "/apps/oasis/assets/images/light.png",
+   "popularity": 50,
+   "productCount": 1
+  },
+  {
+   "id": 4,
+   "name": "Kitchen",
+   "slug": "kitchen",
+   "description": "Pieces for the kitchen.",
+   "image": "/apps/oasis/assets/images/kettle.png",
+   "popularity": 50,
+   "productCount": 1
+  },
+  {
+   "id": 5,
+   "name": "Decor",
+   "slug": "decor",
+   "description": "Decor pieces.",
+   "image": "/apps/oasis/assets/images/flower-vase.png",
+   "popularity": 50,
+   "productCount": 2
+  }
+ ]
+}
