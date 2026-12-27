@@ -41,11 +41,11 @@ const ProjectDialog = ({ project, onClose, onRun }) => {
 									<Play size={18} /> Open on the phone
 								</button>
 							)}
-							{project.live && (
-								<a className='button button-ink' href={project.live} target='_blank' rel='noreferrer'>
-									Visit site <ArrowUpRight size={18} />
+							{project.links?.map((link) => (
+								<a key={link.url} className='button button-ink' href={link.url} target='_blank' rel='noreferrer'>
+									{link.label} <ArrowUpRight size={18} />
 								</a>
-							)}
+							))}
 							{project.source && (
 								<a className='button button-line' href={project.source} target='_blank' rel='noreferrer'>
 									<BrandIcon id='github' size={18} /> Source code

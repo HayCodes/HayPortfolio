@@ -9,8 +9,8 @@ const Hero = ({ screen, setScreen, theme, onToggleTheme }) => (
 			<div className='hero-copy'>
 				<h1>I build mobile apps. Try one.</h1>
 				<p>
-					I’m {profile.name}, a Flutter developer in Lagos with a background in React and Next.js. This phone works, and
-					two of the apps on it are mine.
+					I’m {profile.name}, a software engineer in Lagos working in Flutter and Next.js. This phone works, and two of the
+					apps on it are mine.
 				</p>
 				<div className='hero-actions'>
 					<button type='button' className='button button-ink' onClick={() => setScreen('oasis')}>

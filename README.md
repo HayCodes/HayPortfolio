@@ -25,6 +25,7 @@ flutter build web --release --base-href /apps/gamblr/
 flutter build web --release --base-href /apps/oasis/ --dart-define=BASE_URL_DEV=/apps/oasis/api
 ```
 
-Oasis needs `dio` pinned to 5.9.2 and `tools/oasis-web.patch` applied first. The patch makes it web-safe and points it at
+Oasis needs `dio` pinned to 5.9.2, then `tools/oasis-shop.patch` (the Shop screen and two fixes, until they are merged
+into Oasis-App) and `tools/oasis-web.patch` applied, in that order. The second makes it web-safe and points it at
 the sample products in `public/apps/oasis/api`. Copy each `build/web` over the matching folder, leaving out `canvaskit`
 (Flutter loads it from Google's CDN) and keeping `api`.

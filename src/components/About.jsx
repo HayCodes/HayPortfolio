@@ -5,11 +5,11 @@ const About = () => (
 	<section className='section' id='about'>
 		<div className='about'>
 			<div className='about-text'>
-				<h2>From browser to phone</h2>
+				<h2>Phone and browser</h2>
 				{about.map((paragraph) => (
 					<p key={paragraph}>{paragraph}</p>
 				))}
-				<a className='button button-line' href={profile.cv} download>
+				<a className='button button-line' href={profile.cv} download='Hussein Yusuf CV.pdf'>
 					Download CV <Download size={18} />
 				</a>
 			</div>

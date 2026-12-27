@@ -3,44 +3,50 @@
 
 export const profile = {
 	name: 'Hussein Yusuf',
-	role: 'Mobile app developer',
+	role: 'Software engineer',
 	city: 'Lagos, Nigeria',
 	timeZone: 'Africa/Lagos',
 	email: 'reach.out.to.hussein@gmail.com',
 	whatsapp: '2349032469798',
-	cv: '/Hussein- Frontend Engineer.pdf',
+	cv: '/hussein-yusuf-cv.pdf',
 };
 
 export const socials = [
 	{ id: 'github', label: 'GitHub', handle: 'HayCodes', url: 'https://github.com/HayCodes' },
 	{ id: 'linkedin', label: 'LinkedIn', handle: 'this-is-hussein', url: 'https://www.linkedin.com/in/this-is-hussein' },
-	{ id: 'x', label: 'X', handle: '@elonboyyyy', url: 'https://x.com/elonboyyyy' },
+	{ id: 'x', label: 'X', handle: '@reach_hussein', url: 'https://x.com/reach_hussein' },
 	{ id: 'whatsapp', label: 'WhatsApp', handle: 'Chat with me', url: `https://wa.me/${profile.whatsapp}?text=Hello%20Hussein` },
 ];
 
 export const about = [
-	'I started on the web in 2022 and spent nearly three years shipping React and Next.js products: chat, video calls and a student deals platform. Now I build mobile apps with Flutter.',
-	'The web work still shows. I care about load time, slow connections and what a screen does when a request fails, because chat and video calls taught me to.',
+	'I build mobile apps with Flutter and web apps with Next.js. My mobile work is live on the App Store and Google Play: staff scheduling and task boards for Radiant diGiLog, and paid chat and calls for DialMe.',
+	'Right now I’m a frontend engineer at GoonTrip, working on the web app. Moving between phone and browser taught me to care about load time, slow connections and what a screen does when a request fails.',
 ];
 
 export const experience = [
 	{
-		period: '2026 – Now',
-		place: 'Mobile app development',
-		role: 'Flutter and Dart',
-		detail: 'Building Oasis, a furniture store app, and Gamblr, a gaming app interface.',
+		period: 'May 2026 – Now',
+		place: 'GoonTrip',
+		role: 'Frontend engineer',
+		detail: 'Building the web app.',
 	},
 	{
-		period: 'Jan – Sep 2025',
+		period: 'Mar – Aug 2026',
+		place: 'Radiant diGiLog',
+		role: 'Mobile engineer, remote',
+		detail: 'Shipped tasks, shift scheduling, leave and notes in a Flutter workforce app, including a drag-and-drop Kanban board and shift trades with admin approval.',
+	},
+	{
+		period: 'Nov 2025 – Mar 2026',
 		place: 'Minutly',
-		role: 'Frontend engineer, remote',
-		detail: 'Built real-time calls on Agora and sign-in with Firebase Auth, then made calls hold up on slow connections.',
+		role: 'Software engineer, Flutter and Next.js, remote',
+		detail: 'Led the frontend redesign with BLoC and Clean Architecture, added Stripe payments with 3D Secure and cut frame drops by 20%.',
 	},
 	{
-		period: 'May 2024 – Jul 2025',
+		period: 'Dec 2023 – Sep 2025',
 		place: 'DialMe',
-		role: 'Frontend engineer, remote',
-		detail: 'Built real-time chat with Socket.IO, added multiple languages and cut media costs by 80% with Cloudinary and caching.',
+		role: 'Software engineer, Flutter and Next.js, remote',
+		detail: 'Built video and audio calls with Agora and Socket.IO, cut call setup time by 40% and reduced media costs by 80%.',
 	},
 	{
 		period: 'Feb 2023 – Mar 2024',
@@ -57,19 +63,48 @@ export const experience = [
 ];
 
 export const toolkit = [
-	{ group: 'Mobile', items: ['Flutter', 'Dart', 'BLoC', 'GoRouter', 'Dio', 'GetIt'] },
-	{ group: 'Web', items: ['TypeScript', 'React', 'Next.js', 'Vue', 'Tailwind CSS', 'TanStack', 'Redux'] },
-	{ group: 'Real-time and services', items: ['Agora', 'Socket.IO', 'Firebase', 'OneSignal', 'Cloudinary'] },
-	{ group: 'Shipping', items: ['Git', 'GitHub Actions', 'REST APIs', 'Vercel', 'Netlify'] },
+	{ group: 'Mobile', items: ['Flutter', 'Dart', 'Android Studio', 'Xcode', 'App Store and Play Store releases'] },
+	{ group: 'Architecture', items: ['Clean Architecture', 'BLoC', 'Riverpod', 'GetIt', 'Dio'] },
+	{ group: 'Web', items: ['TypeScript', 'React', 'Next.js', 'Tailwind CSS'] },
+	{ group: 'Real-time and services', items: ['Agora', 'Socket.IO', 'Firebase', 'Stripe', 'OneSignal', 'Cloudinary'] },
+	{ group: 'Tools', items: ['Git', 'GitHub Actions', 'Figma', 'Jira', 'Trello'] },
 ];
 
 export const projects = [
+	{
+		id: 'digilog',
+		name: 'Radiant diGiLog',
+		kind: 'mobile',
+		summary: 'A workforce app for shifts, tasks, attendance and leave.',
+		body: 'I shipped four modules of this Flutter app: tasks, shift scheduling, leave and notes. That included a drag-and-drop Kanban board, open shifts that staff can claim or trade with admin approval, and leave balances worked out from company policy.',
+		stack: ['Flutter', 'Riverpod', 'Clean Architecture', 'Dio', 'Firebase'],
+		image: '/work/digilog.webp',
+		tint: '#c9b8f5',
+		links: [
+			{ label: 'App Store', url: 'https://apps.apple.com/us/app/radiant-digilog/id6766849964' },
+			{ label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.digilog.app' },
+		],
+	},
+	{
+		id: 'dialme',
+		name: 'DialMe',
+		kind: 'mobile',
+		summary: 'Paid private chat and calls between creators and their audience.',
+		body: 'I worked on DialMe across Flutter and Next.js: real-time chat, video and audio calls for up to 10 people, several languages and cheaper media handling. The Android app is now listed as Midnight Talk.',
+		stack: ['Flutter', 'Next.js', 'Agora', 'Socket.IO', 'Cloudinary'],
+		image: '/work/dialme.webp',
+		tint: '#b9d6cb',
+		links: [
+			{ label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=app.dialme' },
+			{ label: 'Web app', url: 'https://dialme.chat' },
+		],
+	},
 	{
 		id: 'oasis',
 		name: 'Oasis',
 		kind: 'mobile',
 		summary: 'A furniture store app with browsing, categories and product pages.',
-		body: 'Built with Flutter and split by feature, with BLoC for state and GoRouter for navigation. It has sign-in, password reset, sorting, grid and list views, loading skeletons and a retry screen for when a request fails.',
+		body: 'Built with Flutter and split by feature, with BLoC for state and GoRouter for navigation. It has sign-in, password reset, a filterable shop, sorting, loading skeletons and a retry screen for when a request fails.',
 		stack: ['Flutter', 'Dart', 'BLoC', 'GoRouter', 'Dio'],
 		image: '/work/oasis.webp',
 		tint: '#d9d4f7',
@@ -102,26 +137,15 @@ export const projects = [
 		source: 'https://github.com/HayCodes/FotoLab',
 	},
 	{
-		id: 'dialme',
-		name: 'DialMe',
-		kind: 'web',
-		summary: 'Paid private messaging between creators and their audience.',
-		body: 'A real-time messaging platform where people pay only when they want to chat. I worked on the chat itself, language support and media handling.',
-		stack: ['Next.js', 'TypeScript', 'Socket.IO', 'Tailwind CSS'],
-		image: '/work/dialme.webp',
-		tint: '#b9d6cb',
-		live: 'https://dialme.chat',
-	},
-	{
 		id: 'dialme-now',
 		name: 'DialMe Now',
 		kind: 'web',
 		summary: 'Video and audio calls from a shared link. Formerly Minutly.',
-		body: 'A call app built on Agora, with video, audio-only calls and a layout made for phones first. I focused on keeping calls going when the connection is weak.',
-		stack: ['Next.js', 'Agora', 'Firebase Auth', 'Tailwind CSS'],
+		body: 'A call app built on Agora, with video and audio-only calls and a layout made for phones first. I led the frontend redesign and added Stripe payments.',
+		stack: ['Flutter', 'Next.js', 'Agora', 'Stripe'],
 		image: '/work/dialme-now.webp',
 		tint: '#f6c9cf',
-		live: 'https://dialme.now',
+		links: [{ label: 'Visit site', url: 'https://dialme.now' }],
 	},
 	{
 		id: 'unideals',
@@ -132,7 +156,7 @@ export const projects = [
 		stack: ['Next.js', 'OneSignal', 'Tailwind CSS'],
 		image: '/work/unideals.webp',
 		tint: '#ffd0bf',
-		live: 'https://myunideals.com',
+		links: [{ label: 'Visit site', url: 'https://myunideals.com' }],
 	},
 	{
 		id: 'solnest',
@@ -175,8 +199,8 @@ export const testimonials = [
 
 // The scripted chat inside the phone's Messages app.
 export const chat = [
-	{ ask: 'What do you build?', reply: 'Mobile apps with Flutter. Before that, web apps with React and Next.js.' },
+	{ ask: 'What do you build?', reply: 'Mobile apps with Flutter and web apps with Next.js.' },
 	{ ask: 'Can I try one?', reply: 'Yes. Go back to the home screen and tap Gamblr or Oasis. Both are the real apps.' },
-	{ ask: 'What did you do before mobile?', reply: 'Frontend for DialMe, Minutly and Unideals: chat, video calls and student deals.' },
+	{ ask: 'Where do you work?', reply: 'GoonTrip, on the web app. Before that, I built Flutter apps at Radiant diGiLog, Minutly and DialMe.' },
 	{ ask: 'How do I reach you?', reply: `Email ${profile.email}, or use the form at the bottom of this page.` },
 ];
