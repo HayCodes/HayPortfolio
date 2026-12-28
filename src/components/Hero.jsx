@@ -1,12 +1,11 @@
 import { ArrowDown, MapPin, Play } from 'lucide-react';
-import { experience, profile } from '../data/profile';
+import { profile } from '../data/profile';
 import { useLocalTime } from '../lib/hooks';
 import LagosScene from './LagosScene';
 import Phone from './phone/Phone';
 
 const Hero = ({ screen, setScreen, theme, onToggleTheme }) => {
 	const time = useLocalTime();
-	const [job] = experience;
 
 	return (
 		<section className='hero' id='top'>
@@ -16,7 +15,7 @@ const Hero = ({ screen, setScreen, theme, onToggleTheme }) => {
 						<img src='/work/hussein.webp' alt='' width='52' height='52' />
 						<span>
 							<strong>Hi, I’m {profile.name.split(' ')[0]}</strong>
-							{job.role} at {job.place}
+							{profile.role}
 						</span>
 					</div>
 					<h1>

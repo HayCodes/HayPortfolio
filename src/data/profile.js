@@ -3,7 +3,7 @@
 
 export const profile = {
 	name: 'Hussein Yusuf',
-	role: 'Software engineer',
+	role: 'Software Engineer',
 	city: 'Lagos, Nigeria',
 	timeZone: 'Africa/Lagos',
 	email: 'reach.out.to.hussein@gmail.com',
