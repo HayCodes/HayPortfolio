@@ -84,7 +84,7 @@ export const projects = [
 		name: 'DialMe',
 		kind: 'mobile',
 		summary: 'Paid private chat and calls between creators and their audience.',
-		body: 'I worked on DialMe across Flutter and Next.js: real-time chat, video and audio calls for up to 10 people, several languages and cheaper media handling. The Android app is now listed as Midnight Talk.',
+		body: 'I worked on DialMe across Flutter and Next.js: real-time chat, video and audio calls for up to 10 people, several languages and cheaper media handling. The web and Android apps are now called Midnight Talk.',
 		stack: ['Flutter', 'Next.js', 'Agora', 'Socket.IO', 'Cloudinary'],
 		image: '/work/dialme.webp',
 		tint: '#b9d6cb',
