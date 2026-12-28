@@ -98,7 +98,7 @@ export const ExperienceScreen = () => (
 				<li key={item.place}>
 					<strong>{item.place}</strong>
 					<span>{item.role}</span>
-					<small>{item.period}</small>
+					{item.period && <small>{item.period}</small>}
 				</li>
 			))}
 		</ul>

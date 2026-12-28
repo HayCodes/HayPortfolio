@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import { projects } from '../data/profile';
 
 const FILTERS = [
@@ -31,8 +32,15 @@ const Work = ({ onOpen }) => {
 							<span className='work-frame' style={{ backgroundColor: project.tint }}>
 								<img src={project.image} alt={`${project.name} screenshot`} loading='lazy' />
 							</span>
-							<span className='work-name'>{project.name}</span>
-							<span className='work-summary'>{project.summary}</span>
+							<span className='work-caption'>
+								<span>
+									<span className='work-name'>{project.name}</span>
+									<span className='work-summary'>{project.summary}</span>
+								</span>
+								<span className='work-arrow' aria-hidden='true'>
+									<ArrowUpRight size={20} />
+								</span>
+							</span>
 						</button>
 					</li>
 				))}

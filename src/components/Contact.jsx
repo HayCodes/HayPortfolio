@@ -12,8 +12,8 @@ const Contact = () => {
 	const sending = status.type === 'sending';
 
 	return (
-		<section className='contact' id='contact'>
-			<div className='contact-inner'>
+		<section className='section' id='contact'>
+			<div className='contact'>
 				<div className='contact-text'>
 					<h2>Have an app in mind?</h2>
 					<p>Tell me what it should do and who it’s for.</p>

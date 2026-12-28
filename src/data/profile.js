@@ -20,7 +20,7 @@ export const socials = [
 
 export const about = [
 	'I build mobile apps with Flutter and web apps with Next.js. My mobile work is live on the App Store and Google Play: staff scheduling and task boards for Radiant diGiLog, and paid chat and calls for DialMe.',
-	'Right now I’m a frontend engineer at GoonTrip, working on the web app. Moving between phone and browser taught me to care about load time, slow connections and what a screen does when a request fails.',
+	'Right now I’m at GoonTrip, building a travel web app where people search flights, buy eSIMs and collect a whole trip in one bag.',
 ];
 
 export const experience = [
@@ -28,37 +28,31 @@ export const experience = [
 		period: 'May 2026 – Now',
 		place: 'GoonTrip',
 		role: 'Frontend engineer',
-		detail: 'Building the web app.',
 	},
 	{
 		period: 'Mar – Aug 2026',
 		place: 'Radiant diGiLog',
-		role: 'Mobile engineer, remote',
-		detail: 'Shipped tasks, shift scheduling, leave and notes in a Flutter workforce app, including a drag-and-drop Kanban board and shift trades with admin approval.',
+		role: 'Mobile engineer',
 	},
 	{
 		period: 'Nov 2025 – Mar 2026',
 		place: 'Minutly',
-		role: 'Software engineer, Flutter and Next.js, remote',
-		detail: 'Led the frontend redesign with BLoC and Clean Architecture, added Stripe payments with 3D Secure and cut frame drops by 20%.',
+		role: 'Software engineer',
 	},
 	{
 		period: 'Dec 2023 – Sep 2025',
 		place: 'DialMe',
-		role: 'Software engineer, Flutter and Next.js, remote',
-		detail: 'Built video and audio calls with Agora and Socket.IO, cut call setup time by 40% and reduced media costs by 80%.',
+		role: 'Software engineer',
 	},
 	{
 		period: 'Feb 2023 – Mar 2024',
 		place: 'Unideals',
-		role: 'Frontend engineer, remote',
-		detail: 'Added OneSignal notifications and improved organic search traffic by 60%.',
+		role: 'Frontend engineer',
 	},
 	{
-		period: '2019 – 2024',
+		period: null,
 		place: 'University of Ilorin',
 		role: 'B.Sc. Biochemistry',
-		detail: null,
 	},
 ];
 
@@ -95,6 +89,7 @@ export const projects = [
 		image: '/work/dialme.webp',
 		tint: '#b9d6cb',
 		links: [
+			{ label: 'App Store', url: 'https://apps.apple.com/us/app/dialme/id6749075896' },
 			{ label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=app.dialme' },
 			{ label: 'Web app', url: 'https://dialme.chat' },
 		],
@@ -201,6 +196,6 @@ export const testimonials = [
 export const chat = [
 	{ ask: 'What do you build?', reply: 'Mobile apps with Flutter and web apps with Next.js.' },
 	{ ask: 'Can I try one?', reply: 'Yes. Go back to the home screen and tap Gamblr or Oasis. Both are the real apps.' },
-	{ ask: 'Where do you work?', reply: 'GoonTrip, on the web app. Before that, I built Flutter apps at Radiant diGiLog, Minutly and DialMe.' },
+	{ ask: 'Where do you work?', reply: 'GoonTrip, on a travel web app with flights, eSIMs and trip planning. Before that, I built Flutter apps at Radiant diGiLog, Minutly and DialMe.' },
 	{ ask: 'How do I reach you?', reply: `Email ${profile.email}, or use the form at the bottom of this page.` },
 ];
